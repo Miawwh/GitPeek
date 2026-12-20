@@ -59,9 +59,9 @@ multiLanguage.forEach((select) => {
 
 function changeFlagCountry(nameFlagCountry) {
   if (window.getComputedStyle(iconHumberger).display === "none") {
-    flagCountry[0].setAttribute("src", `/assets/images/${nameFlagCountry} `);
+    flagCountry[0].setAttribute("src", `../assets/images/${nameFlagCountry} `);
   } else if (window.getComputedStyle(iconHumberger).display === "flex") {
-    flagCountry[1].setAttribute("src", `/assets/images/${nameFlagCountry} `);
+    flagCountry[1].setAttribute("src", `../assets/images/${nameFlagCountry} `);
   }
 }
 
