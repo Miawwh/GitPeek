@@ -1,5 +1,5 @@
 import { languages } from "./bahasa.js";
-import axios from "../../node_modules/axios/dist/esm/axios.js";
+import axios from "https://cdn.jsdelivr.net/npm/axios@1/dist/esm/axios.min.js";
 
 //
 const title_G = document.querySelector("h1").children[0];
