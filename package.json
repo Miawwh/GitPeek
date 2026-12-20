@@ -1,0 +1,22 @@
+{
+  "name": "gitpeek",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch",
+    "build": "npx tailwindcss -o ./src/final.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "axios": "^1.22.0",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "tailwindcss-motion": "^1.1.1"
+  }
+}
